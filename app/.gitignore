@@ -1,0 +1,82 @@
+#/build
+####################################
+# ANDROID / ANDROID STUDIO
+####################################
+
+# Gradle
+.gradle/
+build/
+
+# Local configuration file (SDK path)
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Android Studio generated
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystore files (MUY IMPORTANTE NO SUBIR)
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+####################################
+# KOTLIN / JVM
+####################################
+*.class
+
+####################################
+# OS FILES
+####################################
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+####################################
+# TEMP / CACHE
+####################################
+*.tmp
+*.bak
+*.swp
+*.swo
+
+####################################
+# APK / AAB OUTPUTS
+####################################
+
+*.apk
+*.aab
+
+####################################
+# NODE / VERCEL (por seguridad)
+####################################
+
+node_modules/
+.vercel/
+
+####################################
+# ENV / SECRETS
+####################################
+.env
+.env.*
+
+####################################
+# MISC
+####################################
+
+# Ignore generated files
+out/
+
+
